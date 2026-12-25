@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Corporate Security (OCI Cloud Guard, Data Safe & Identity)](https://oracle.com)**  
-
-  Enterprise cloud and database security management suite offering automated Cloud Security Posture Management (CSPM), database activity auditing, data masking, and Identity Governance.
-
-
-
-- **[CrowdStrike Falcon](https://crowdstrike.com)**  
-
-  Cloud-native XDR, Endpoint Detection and Response (EDR), Cloud Security, Identity Protection, and Next-Gen SIEM platform powered by a single lightweight agent and threat intelligence.
-
-
-
-- **[Palo Alto Networks (Strata, Prisma & Cortex)](https://paloaltonetworks.com)**  
-
-  Comprehensive enterprise security portfolio uniting Next-Generation Firewalls (NGFW), Prisma Access SASE, Prisma Cloud CNAPP, and Cortex XSIAM/XSOAR autonomous security operations.
-
-
-
-- **[Okta Workforce & Customer Identity Cloud](https://okta.com)**  
-
-  Enterprise Identity and Access Management (IAM) platform delivering Single Sign-On (SSO), adaptive phishing-resistant MFA, Identity Governance, and Privileged Access Management.
-
-
-
-- **[Zscaler Zero Trust Exchange](https://zscaler.com)**  
-
-  Cloud-native Security Service Edge (SSE) and Zero Trust Network Access (ZTNA) platform securely connecting users, devices, and workloads without legacy VPNs or exposed attack surfaces.
-
-
-
-- **[Splunk Enterprise Security & SOAR (Cisco)](https://splunk.com)**  
-
-  Industry-benchmark enterprise SIEM and Security Orchestration, Automation, and Response (SOAR) platform for high-scale log correlation, threat hunting, and compliance reporting.
-
-
-
-- **[Microsoft Defender XDR & Microsoft Entra](https://microsoft.com)**  
-
-  Unified enterprise security management suite integrating endpoint, identity, email/collaboration, and cloud workload protection with Security Copilot AI investigation.
-
-
-
-- **[SentinelOne Singularity](https://sentinelone.com)**  
-
-  Autonomous AI-driven cybersecurity platform uniting endpoint, cloud, identity, and AI-SIEM protection with real-time behavioral threat prevention and automated ransomware rollback.
-
-
-
-- **[Fortinet Security Fabric (FortiGate, FortiSIEM & FortiSASE)](https://fortinet.com)**  
-
-  Integrated network and enterprise security architecture combining ASIC-accelerated NGFWs, SD-WAN, ZTNA, EDR, and centralized SOC analytics.
-
-
-
-- **[Proofpoint](https://proofpoint.com)**  
-
-  Enterprise human-centric cybersecurity platform specializing in Secure Email Gateways (SEG), Business Email Compromise (BEC) defense, Data Loss Prevention (DLP), and security awareness training.
+| Product | Description | Pricing | Free Tier Limit | Company Revenue |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Defender XDR & Microsoft Entra](https://microsoft.com)** | Unified enterprise security management suite integrating endpoint, identity, email/collaboration, and cloud workload protection with Security Copilot AI investigation. | Entra ID P1: $7/user/mo; Entra ID P2: $10/user/mo; Defender Suite for Business Premium: $10/user/mo; Defender Suite Add-on (E3): $12/user/mo | Entra ID Free: $0 forever (basic directory, SSO, MFA); Entra External ID: up to 50,000 MAUs/mo; 30-day free trial for Defender XDR & Entra P1/P2 (credit card required) | $331.8B (Microsoft FY26) |
+| **[Oracle Corporate Security (OCI Cloud Guard, Data Safe & Identity)](https://oracle.com)** | Enterprise cloud and database security management suite offering automated Cloud Security Posture Management (CSPM), database activity auditing, data masking, and Identity Governance. | OCI IAM & Cloud Guard: $0 included with OCI; Data Safe: free up to 1M audit records/mo/target, overage billed per million records | Always Free: core OCI IAM & Cloud Guard; Data Safe: 1M audit records/mo per target database; 30-day OCI Free Trial with $300 credit | $67.4B (Oracle FY26) |
+| **[Splunk Enterprise Security & SOAR (Cisco)](https://splunk.com)** | Industry-benchmark enterprise SIEM and Security Orchestration, Automation, and Response (SOAR) platform for high-scale log correlation, threat hunting, and compliance reporting. | Base Splunk Cloud/Enterprise: ~$700–$2,000+/GB/day/year; ES add-on adds ~55%–100% to base ingest cost | Splunk Cloud: 14-day free trial (up to 5 GB/day); Splunk Enterprise self-hosted: 60-day trial (500 MB/day); ES Essentials: 30-day sales-assisted trial | $63.33B (Cisco FY26) |
+| **[Palo Alto Networks (Strata, Prisma & Cortex)](https://paloaltonetworks.com)** | Comprehensive enterprise security portfolio uniting Next-Generation Firewalls (NGFW), Prisma Access SASE, Prisma Cloud CNAPP, and Cortex XSIAM/XSOAR autonomous security operations. | Cloud NGFW: from ~$1.50/hr; VM-Series: from ~$1.35/hr; Prisma Access/Cortex: annual per-user or per-endpoint/GB-day contracts | 14–30 day sales-assisted Proof of Concept (PoC) trial with scoped endpoints/users (no self-service free tier) | $11.48B (FY26) |
+| **[Fortinet Security Fabric (FortiGate, FortiSIEM & FortiSASE)](https://fortinet.com)** | Integrated network and enterprise security architecture combining ASIC-accelerated NGFWs, SD-WAN, ZTNA, EDR, and centralized SOC analytics. | FortiGate 40F/60F hardware: from ~$400–$800 (~$850–$1,500 with FortiCare/FortiGuard); FortiSASE: ~$50–$90+/user/year (50-user min) | FortiGate-VM: permanent trial mode (with functional limits) or 30-day cloud VM trial; FortiSIEM/FortiSASE: 14–30 day sales-assisted PoC | $7.88B (FY26 TTM) |
+| **[CrowdStrike Falcon](https://crowdstrike.com)** | Cloud-native XDR, Endpoint Detection and Response (EDR), Cloud Security, Identity Protection, and Next-Gen SIEM platform powered by a single lightweight agent and threat intelligence. | Falcon Go: $59.99/device/year ($7.99/mo); Falcon Pro: $99.99/device/year ($14.99/mo); Falcon Enterprise: $184.99/device/year ($19.99/mo) | 15-day free trial (no credit card required; includes Falcon Prevent NGAV, Device Control, and optional EDR telemetry) | $4.81B (FY26) |
+| **[Zscaler Zero Trust Exchange](https://zscaler.com)** | Cloud-native Security Service Edge (SSE) and Zero Trust Network Access (ZTNA) platform securely connecting users, devices, and workloads without legacy VPNs or exposed attack surfaces. | ZIA: from ~$72/user/year (~$8–$12/user/mo); ZPA: from ~$140/user/year (~$6–$10/user/mo); ZIA+ZPA Business bundle: ~$225–$281/user/year | 14–30 day sales-assisted Proof of Concept (PoC) trial for a limited subset of users (no self-service free tier) | $3.35B (FY26) |
+| **[Okta Workforce & Customer Identity Cloud](https://okta.com)** | Enterprise Identity and Access Management (IAM) platform delivering Single Sign-On (SSO), adaptive phishing-resistant MFA, Identity Governance, and Privileged Access Management. | Workforce Starter: $6/user/mo; Core Essentials: $14/user/mo; Essentials: $17/user/mo ($1,500/yr minimum contract) | Workforce: 30-day free trial (up to 100 test users in sandbox); Customer Identity (Auth0): free forever up to 25,000 MAUs | $2.90B (FY26) |
+| **[Proofpoint](https://proofpoint.com)** | Enterprise human-centric cybersecurity platform specializing in Secure Email Gateways (SEG), Business Email Compromise (BEC) defense, Data Loss Prevention (DLP), and security awareness training. | Proofpoint Essentials Business: ~$2.75–$3.93/user/mo; Advanced: ~$3.75–$5.37/user/mo; Professional: ~$5.33–$8.14/user/mo | 30-day free trial for Proofpoint Essentials (no credit card required; live mail-flow evaluation) | $2.45B ARR (FY25) |
+| **[SentinelOne Singularity](https://sentinelone.com)** | Autonomous AI-driven cybersecurity platform uniting endpoint, cloud, identity, and AI-SIEM protection with real-time behavioral threat prevention and automated ransomware rollback. | Singularity Core: ~$69.99/endpoint/year (~$6/mo); Control: ~$79.99/endpoint/year (~$8/mo); Complete: ~$179.99/endpoint/year (~$12/mo) | 14–30 day partner/sales-assisted Proof of Concept (PoC) trial (no self-service free tier) | $1.00B (FY26) |
 
 
 
