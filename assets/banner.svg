@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Enterprise Security Management Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0E172A" />
+      <stop offset="100%" stop-color="#131F38" />
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.5" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="100" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="100;130;100" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="220" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="220;180;220" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Security Flow Lines (Behind Text) -->
+  <path d="M 0 265 Q 300 230 600 265 T 1200 265" fill="none" stroke="url(#accentLine)" stroke-width="2" opacity="0.6">
+    <animate attributeName="d" values="M 0 265 Q 300 230 600 265 T 1200 265; M 0 265 Q 300 290 600 265 T 1200 265; M 0 265 Q 300 230 600 265 T 1200 265" dur="7s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Decorative Shield Icon (Left) -->
+  <g transform="translate(80, 105)" opacity="0.9">
+    <path d="M45 0 L90 18 V52 C90 80 68 102 45 112 C22 102 0 80 0 52 V18 L45 0 Z" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5" />
+    <path d="M45 14 L76 26 V50 C76 70 60 88 45 96 C30 88 14 70 14 50 V26 L45 14 Z" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.5" />
+    <path d="M32 54 L42 64 L62 42" fill="none" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+    <text x="200" y="138" font-size="38" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+      Awesome Enterprise Security Management
+    </text>
+    <text x="200" y="180" font-size="18" font-weight="500" fill="#94A3B8">
+      Curated Ecosystem of SaaS Platforms &amp; Open-Source Security Control Planes
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(200, 208)" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="95" height="28" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1" />
+      <text x="47.5" y="18.5" text-anchor="middle" fill="#38BDF8">SIEM &amp; XDR</text>
+
+      <rect x="107" y="0" width="95" height="28" rx="14" fill="#0F172A" stroke="#8B5CF6" stroke-width="1" />
+      <text x="154.5" y="18.5" text-anchor="middle" fill="#C4B5FD">IAM &amp; IGA</text>
+
+      <rect x="214" y="0" width="115" height="28" rx="14" fill="#0F172A" stroke="#34D399" stroke-width="1" />
+      <text x="271.5" y="18.5" text-anchor="middle" fill="#6EE7B7">Zero Trust</text>
+
+      <rect x="341" y="0" width="105" height="28" rx="14" fill="#0F172A" stroke="#F472B6" stroke-width="1" />
+      <text x="393.5" y="18.5" text-anchor="middle" fill="#F9A8D4">NGFW &amp; SOAR</text>
+    </g>
+  </g>
+</svg>

@@ -1,46 +1,45 @@
-# Awesome-Enterprise-Security-Management
+![Awesome Enterprise Security Management Banner](assets/banner.svg)
 
-## Top Enterprise Security Management Ecosystem
+# 🛡️ Awesome Enterprise Security Management
 
+<p align="left">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://disoord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Enterprise-Security-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Security-Management?style=flat-square&logo=github" alt="GitHub Stars"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-Enterprise-Security-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on SIEM & XDR Security Operations, Identity & Access Management (IAM/IGA), Zero-Trust Network Access (ZTNA) & Perimeter Firewalls, Email & Phishing Defense, Vulnerability Management & SOAR*  
-
+**Curated List of Enterprise Security Management SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on SIEM & XDR Security Operations, Identity & Access Management (IAM/IGA), Zero-Trust Network Access (ZTNA) & Perimeter Firewalls (NGFW), Email & Phishing Defense, Secrets Management, Threat Intelligence, and SOAR*  
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS/commercial cybersecurity platforms** and **open-source security projects** for **Enterprise Security Management**. These platforms, defensive agents, and security control planes govern organizational security posture end to end—combining SIEM/XDR threat detection, Endpoint Detection and Response (EDR), Identity and Access Management (SSO/MFA/IGA), Zero-Trust Network Access (ZTNA), Next-Generation Firewalls (NGFW), secure email gateways, and automated SOAR incident response.
 
-
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise Security Management**. These platforms, defensive agents, and security control planes govern organizational security posture end to end—combining SIEM/XDR threat detection, Endpoint Detection and Response (EDR), Identity and Access Management (SSO/MFA/IGA), Zero-Trust Network Access (ZTNA), Next-Generation Firewalls, secure email gateways, and automated SOAR incident response.
-
-
-
-**Examples** include Oracle Corporate Security (OCI Cloud Guard, Data Safe & IAM), CrowdStrike Falcon, Palo Alto Networks (Strata, Prisma & Cortex), Okta, Zscaler Zero Trust Exchange, Splunk Enterprise Security, Microsoft Defender XDR & Entra, SentinelOne Singularity, Fortinet Security Fabric, and Proofpoint (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, unified XDR/SIEM & EDR engines (Wazuh, Velociraptor, Graylog, OpenSearch Security Analytics), Identity & Access Management stacks (Keycloak, Authentik, Evolveum midPoint, Teleport), Zero-Trust & NGFW perimeter security (OpenZiti, NetBird, OPNsense, Suricata, CrowdSec), and email/phishing gateways (Rspamd, Proxmox Mail Gateway, Gophish) — ideal for CISOs, SecOps engineers, security architects, and blue-team defenders.
-
-
+**Keywords:** `enterprise-security`, `cybersecurity`, `siem`, `xdr`, `edr`, `iam`, `iga`, `zero-trust`, `ztna`, `ngfw`, `soar`, `threat-intelligence`, `open-source-security`, `awesome-list`.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🌐 SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global enterprise security and cybersecurity market is estimated at **$244 billion to $302 billion in 2026** (with Gartner projecting ~$244B in enterprise information security spending and Grand View Research valuing the broader market at $302B). The sector is **moderately fragmented with strong platformization consolidation**: while thousands of specialized point-solution vendors exist across IAM, SIEM, EDR, and email defense, large multi-pillar platforms (Microsoft, Palo Alto Networks, CrowdStrike, Cisco/Splunk, Fortinet) are capturing increasing market share as enterprises consolidate vendors.
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## 🌐 SaaS / Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Revenue |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,118 +54,101 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Proofpoint](https://proofpoint.com)** | Enterprise human-centric cybersecurity platform specializing in Secure Email Gateways (SEG), Business Email Compromise (BEC) defense, Data Loss Prevention (DLP), and security awareness training. | Proofpoint Essentials Business: ~$2.75–$3.93/user/mo; Advanced: ~$3.75–$5.37/user/mo; Professional: ~$5.33–$8.14/user/mo | 30-day free trial for Proofpoint Essentials (no credit card required; live mail-flow evaluation) | $2.45B ARR (FY25) |
 | **[SentinelOne Singularity](https://sentinelone.com)** | Autonomous AI-driven cybersecurity platform uniting endpoint, cloud, identity, and AI-SIEM protection with real-time behavioral threat prevention and automated ransomware rollback. | Singularity Core: ~$69.99/endpoint/year (~$6/mo); Control: ~$79.99/endpoint/year (~$8/mo); Complete: ~$179.99/endpoint/year (~$12/mo) | 14–30 day partner/sales-assisted Proof of Concept (PoC) trial (no self-service free tier) | $1.00B (FY26) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
-
-
-- **[Wazuh (`wazuh/wazuh`)](https://github.com)**  
-
-  Flagship open-source XDR and SIEM platform unifying endpoint threat detection, log data analysis, file integrity monitoring (FIM), vulnerability detection, cloud security posture, and active response.
-
-
-
-- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com)**  
-
-  Advanced open-source Digital Forensics and Incident Response (DFIR) and EDR platform using VQL (Velociraptor Query Language) to hunt threats and quarantine compromised hosts across global fleets.
-
-
-
-- **[Keycloak (`keycloak/keycloak`)](https://github.com)**  
-
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Industry-standard CNCF open-source Identity and Access Management server providing enterprise SSO (OIDC/OAuth2/SAML), WebAuthn/FIDO2 MFA, LDAP/AD federation, and fine-grained RBAC.
 
+- **[Infisical (`Infisical/infisical`)](https://github.com/Infisical/infisical)** [![GitHub Stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white)](https://github.com/Infisical/infisical/stargazers)  
+  Open-source secrets management, PKI, and dynamic credential platform safeguarding API keys, certificates, and database passwords across enterprise infrastructure.
 
+- **[NetBird (`netbirdio/netbird`)](https://github.com/netbirdio/netbird)** [![GitHub Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+  Open-source Zero Trust Network Access (ZTNA) and WireGuard-based peer-to-peer overlay networking platform eliminating public inbound firewall ports with identity-verified micro-segmentation.
 
-- **[Authentik (`goauthentik/authentik`)](https://github.com)**  
-
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Modern, flexible open-source Identity Provider (IdP) and forward-auth reverse proxy featuring programmable Python authorization policies, SSO, SCIM provisioning, and passkey authentication.
 
-
-
-- **[Evolveum midPoint (`Evolveum/midpoint`)](https://github.com)**  
-
-  Enterprise-grade open-source Identity Governance and Administration (IGA) platform managing joiner/mover/leaver lifecycles, role mining, access certifications, and Segregation of Duties (SoD).
-
-
-
-- **[Teleport (`gravitational/teleport`)](https://github.com)**  
-
+- **[Teleport (`gravitational/teleport`)](https://github.com/gravitational/teleport)** [![GitHub Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Open-source Zero-Trust Identity-Native Infrastructure Access and PAM platform replacing static SSH keys, VPNs, and database credentials with short-lived certificates and full session recording.
 
+- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+  Flagship open-source XDR and SIEM platform unifying endpoint threat detection, log data analysis, file integrity monitoring (FIM), vulnerability detection, cloud security posture, and active response.
 
+- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com/crowdsecurity/crowdsec)** [![GitHub Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+  Collaborative open-source Intrusion Prevention System (IPS) and behavior-based threat intelligence engine that detects malicious IPs and shares blocklists across the community.
 
-- **[OpenZiti (`openziti/ziti`) & NetBird (`netbirdio/netbird`)](https://github.com)**  
+- **[Gophish (`gophish/gophish`)](https://github.com/gophish/gophish)** [![GitHub Stars](https://img.shields.io/github/stars/gophish/gophish?style=social&color=white)](https://github.com/gophish/gophish/stargazers)  
+  Open-source phishing simulation and security awareness training framework for enterprises and red teams to test and harden human-layer defenses.
 
-  Open-source Zero Trust Network Access (ZTNA) and WireGuard-based peer-to-peer overlay networking platforms eliminating public inbound firewall ports with identity-verified micro-segmentation.
+- **[OpenBao (`openbao/openbao`)](https://github.com/openbao/openbao)** [![GitHub Stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+  Linux Foundation-backed open-source secrets management, encryption-as-a-service, and identity-based access control fork of HashiCorp Vault.
 
+- **[Falco (`falcosecurity/falco`)](https://github.com/falcosecurity/falco)** [![GitHub Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+  CNCF-graduated cloud-native runtime security and threat detection engine using eBPF to monitor Linux kernel, container, and Kubernetes anomalies in real time.
 
+- **[Zeek (`zeek/zeek`)](https://github.com/zeek/zeek)** [![GitHub Stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
+  Powerful open-source network security monitoring (NSM) framework generating rich, structured transaction logs for deep traffic forensics and threat hunting.
 
-- **[OPNsense (`opnsense/core`)](https://github.com)**  
+- **[Graylog (`Graylog2/graylog2-server`)](https://github.com/Graylog2/graylog2-server)** [![GitHub Stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
+  Centralized log management and SIEM platform built for high-speed log ingestion, correlation alerts, and security operations dashboards.
 
+- **[Suricata (`OISF/suricata`)](https://github.com/OISF/suricata)** [![GitHub Stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+  High-performance, multi-threaded open-source Intrusion Detection System (IDS), Intrusion Prevention System (IPS), and Network Security Monitoring engine.
+
+- **[MISP (`MISP/MISP`)](https://github.com/MISP/MISP)** [![GitHub Stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+  Industry-standard open-source Threat Intelligence Platform (TIP) structuring, correlating, and streaming STIX/TAXII Indicators of Compromise (IoCs) across SIEMs, EDRs, and firewalls.
+
+- **[OPNsense (`opnsense/core`)](https://github.com/opnsense/core)** [![GitHub Stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
   Enterprise-grade open-source FreeBSD-based Next-Generation Firewall (NGFW) and routing platform featuring stateful packet filtering, WireGuard/IPsec VPN, traffic shaping, and Suricata IDS/IPS.
 
+- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+  Open-source Governance, Risk, and Compliance (GRC) platform supporting ISO 27001, SOC 2, NIST CSF, DORA, and automated risk assessments.
 
+- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com/Velocidex/velociraptor)** [![GitHub Stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+  Advanced open-source Digital Forensics and Incident Response (DFIR) and EDR platform using VQL (Velociraptor Query Language) to hunt threats and quarantine compromised hosts across global fleets.
 
-- **[Suricata (`OISF/suricata`) & Zeek (`zeek/zeek`)](https://github.com)**  
+- **[OpenZiti (`openziti/ziti`)](https://github.com/openziti/ziti)** [![GitHub Stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+  Open-source programmable Zero Trust overlay network platform embedding zero-trust connectivity directly into applications and workloads.
 
-  Premier open-source Network Intrusion Detection/Prevention (IDS/IPS) and network traffic analysis engines emitting deep protocol telemetry (DNS, HTTP, TLS/JA4, SMB) for threat hunting.
+- **[TheHive (`TheHive-Project/TheHive`)](https://github.com/TheHive-Project/TheHive)** [![GitHub Stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+  Scalable open-source Security Incident Response Platform (SIRP) and SOAR case-management system tightly integrated with MISP and Cortex analyzers.
 
+- **[Rspamd (`rspamd/rspamd`)](https://github.com/rspamd/rspamd)** [![GitHub Stars](https://img.shields.io/github/stars/rspamd/rspamd?style=social&color=white)](https://github.com/rspamd/rspamd/stargazers)  
+  Fast, modular open-source email filtering and anti-spam/anti-phishing gateway supporting DKIM, DMARC, SPF, and neural network classification.
 
+- **[Evolveum midPoint (`Evolveum/midpoint`)](https://github.com/Evolveum/midpoint)** [![GitHub Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+  Enterprise-grade open-source Identity Governance and Administration (IGA) platform managing joiner/mover/leaver lifecycles, role mining, access certifications, and Segregation of Duties (SoD).
 
-- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com)**  
+---
 
-  Collaborative open-source Intrusion Prevention System (IPS) and threat-intelligence engine analyzing logs to block malicious IPs across Linux firewalls, NGINX, Caddy, Traefik, and Cloudflare.
+## 🤝 How to Contribute
 
+1. Fork this repository.
+2. Add or update an entry in alphabetical/revenue/star order with accurate pricing, limits, and official links.
+3. Submit a Pull Request!
 
+---
 
-- **[Rspamd (`rspamd/rspamd`) & Proxmox Mail Gateway (`proxmox/pmg-api`)](https://github.com)**  
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Security-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Security-Management&type=date&legend=top-left)
 
-  High-performance open-source spam, phishing, and malware filtering engines protecting enterprise email gateways with SPF/DKIM/DMARC enforcement, fuzzy hashing, and ClamAV integration.
+---
 
+## 💖 Support
 
+Thank you for exploring **Awesome Enterprise Security Management**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it to customize for your security team
+- 📢 **Sharing** it with fellow CISOs, SecOps engineers, and blue-team defenders
+- ☕ **Buying me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
 
-- **[Gophish (`gophish/gophish`)](https://github.com)**  
+---
 
-  Popular open-source phishing simulation and security awareness framework enabling corporate security teams to run realistic phishing assessments and measure employee resilience.
+## ⚠️ Disclaimer
 
-
-
-- **[Falco (`falcosecurity/falco`) & Tetragon (`cilium/tetragon`)](https://github.com)**  
-
-  CNCF graduated cloud-native runtime security engines using Linux eBPF to detect and synchronously block anomalous syscalls, container escapes, and privilege escalation in the kernel.
-
-
-
-- **[Trivy (`aquasecurity/trivy`) & OpenVAS (`greenbone/openvas-scanner`)](https://github.com)**  
-
-  Comprehensive open-source vulnerability and configuration scanners auditing networks, OS packages, containers, Kubernetes clusters, IaC templates, and leaked secrets against CVE feeds.
-
-
-
-- **[DefectDojo (`DefectDojo/django-DefectDojo`)](https://github.com)**  
-
-  Leading open-source Application Security Posture Management (ASPM) and vulnerability management hub deduplicating findings across 150+ scanners with SLA risk scoring.
-
-
-
-- **[Shuffle (`Shuffle/Shuffle`) & TheHive (`TheHive-Project/TheHive`)](https://github.com)**  
-
-  Flagship open-source Security Orchestration, Automation, and Response (SOAR) and incident case-management platforms automating alert enrichment, firewall/EDR containment, and SOC workflows.
-
-
-
-- **[MISP (`MISP/MISP`) & OpenCTI (`OpenCTI-Platform/opencti`)](https://github.com)**  
-
-  Industry-standard open-source Threat Intelligence Platforms (TIP) structuring, correlating, and streaming STIX/TAXII Indicators of Compromise (IoCs) across SIEMs, EDRs, and firewalls.
-
-
-
-- **[OpenBao (`openbao/openbao`) & Infisical (`Infisical/infisical`)](https://github.com)**  
-
-  Open-source secrets management, encryption-as-a-service, and dynamic credential brokers safeguarding API keys, PKI certificates, and database passwords across enterprise infrastructure.
-
-
-
-- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com)**
+Pricing, free tier limits, and revenue figures are compiled from public vendor documentation and financial reports as of December 2026 and are subject to change. Always verify current terms directly with the respective vendor.
